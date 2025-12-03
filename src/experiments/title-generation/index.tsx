@@ -25,7 +25,7 @@ import { TitleToolbarWrapper } from './components/TitleToolbarWrapper';
 // Use filter to add toolbar to post-title block
 const withTitleToolbar = createHigherOrderComponent( ( BlockEdit ) => {
 	return ( props: any ) => {
-		// Check if this is the post-title block
+		// Check if this is the post-title block.
 		if ( props.name !== 'core/post-title' ) {
 			return <BlockEdit { ...props } />;
 		}

@@ -29,6 +29,11 @@ module.exports = {
 			'src/experiments/title-generation',
 			'index.tsx'
 		),
+		'experiments/content-structure': path.resolve(
+			process.cwd(),
+			'src/experiments/content-structure',
+			'index.tsx'
+		),
 	},
 
 	plugins: [

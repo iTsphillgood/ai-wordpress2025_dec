@@ -41,10 +41,16 @@ final class Experiment_Registry {
 
 		// Validate experiment ID is not empty.
 		if ( empty( $id ) ) {
+			_doing_it_wrong(
+				__METHOD__,
+				esc_html__( 'Experiment ID cannot be empty.', 'ai' ),
+				'0.1.0'
+			);
 			return false;
 		}
 
 		if ( $this->has_experiment( $id ) ) {
+			// Optional: We could log a notice here, but for now just returning false is sufficient.
 			return false;
 		}
 
