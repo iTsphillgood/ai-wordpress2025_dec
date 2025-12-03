@@ -133,7 +133,7 @@ final class Experiment_Loader {
 					throw new Invalid_Experiment_Exception(
 						sprintf(
 							/* translators: %s: Experiment class name. */
-							esc_html__( 'Experiment class "%s" does not exist.', 'ai' ),
+							esc_html__( 'Experiment class "%s" does not exist or is not a valid class name.', 'ai' ),
 							esc_html( $item )
 						)
 					);
