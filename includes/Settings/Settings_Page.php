@@ -124,6 +124,10 @@ class Settings_Page {
 		}
 
 		$global_enabled = (bool) get_option( Settings_Registration::GLOBAL_OPTION, false );
+
+		if ( defined( 'AI_EXPERIMENTS_FORCE_ENABLED' ) && AI_EXPERIMENTS_FORCE_ENABLED ) {
+			$global_enabled = true;
+		}
 		?>
 		<div class="wrap">
 			<h1><?php echo esc_html( get_admin_page_title() ); ?></h1>
@@ -175,6 +179,7 @@ class Settings_Page {
 									id="<?php echo esc_attr( Settings_Registration::GLOBAL_OPTION ); ?>"
 									value="1"
 									<?php checked( $global_enabled ); ?>
+									<?php disabled( defined( 'AI_EXPERIMENTS_FORCE_ENABLED' ) && AI_EXPERIMENTS_FORCE_ENABLED ); ?>
 									aria-describedby="ai-experiments-global-desc"
 								/>
 								<span class="ai-experiments__toggle-label">

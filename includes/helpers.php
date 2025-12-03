@@ -42,7 +42,8 @@ function normalize_content( string $content ): string {
 	$content = wp_strip_all_tags( (string) $content );
 
 	// Remove unrendered shortcode tags.
-	$content = preg_replace( '#\[.+\](.+)\[/.+\]#', '$1', $content );
+	// We use a non-greedy match to avoid stripping too much content if multiple shortcodes exist.
+	$content = preg_replace( '#\[.+?\](.+?)\[/.+?\]#', '$1', $content );
 
 	/**
 	 * Filters the normalized content to allow for additional cleanup.

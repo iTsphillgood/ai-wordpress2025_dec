@@ -105,6 +105,8 @@ final class Experiment_Loader {
 	private function get_default_experiments(): array {
 		$experiment_classes = array(
 			\WordPress\AI\Experiments\Title_Generation\Title_Generation::class,
+			\WordPress\AI\Experiments\Content_Structure\Content_Structure::class,
+			\WordPress\AI\Experiments\Automotive_Assistant\Automotive_Assistant::class,
 		);
 
 		/**
@@ -133,7 +135,7 @@ final class Experiment_Loader {
 					throw new Invalid_Experiment_Exception(
 						sprintf(
 							/* translators: %s: Experiment class name. */
-							esc_html__( 'Experiment class "%s" does not exist.', 'ai' ),
+							esc_html__( 'Experiment class "%s" does not exist or is not a valid class name.', 'ai' ),
 							esc_html( $item )
 						)
 					);
