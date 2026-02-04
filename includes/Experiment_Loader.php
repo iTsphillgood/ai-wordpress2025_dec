@@ -106,6 +106,7 @@ final class Experiment_Loader {
 		$experiment_classes = array(
 			\WordPress\AI\Experiments\Title_Generation\Title_Generation::class,
 			\WordPress\AI\Experiments\Content_Structure\Content_Structure::class,
+			\WordPress\AI\Experiments\Site_Agent\Site_Agent::class,
 		);
 
 		/**

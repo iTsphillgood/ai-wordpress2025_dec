@@ -34,6 +34,11 @@ module.exports = {
 			'src/experiments/content-structure',
 			'index.tsx'
 		),
+		'experiments/site-agent': path.resolve(
+			process.cwd(),
+			'src/experiments/site-agent',
+			'index.tsx'
+		),
 	},
 
 	plugins: [

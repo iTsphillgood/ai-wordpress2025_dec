@@ -22,3 +22,13 @@
 - **Privacy Concerns**: Sending data to third-party AI providers is always a concern.
 - **Rapid AI Evolution**: The AI landscape changes fast; the plugin needs to keep up with new models and capabilities.
 - **Fragmentation**: Competing AI plugins might fragment the ecosystem.
+
+## Agent-First Evolution
+- **Strength:** "Jules" persona provides a unique narrative for the project.
+- **Opportunity:** The "Site Agent" feature can become the *primary* interface for WP Admin, replacing standard menus with a conversational/task-based UI.
+- **Threat:** Over-engineering the "Memory" (Database) might slow down the site. We must use CPTs efficiently.
+
+## Agent-First Evolution
+- **Strength:** "Jules" persona provides a unique narrative for the project.
+- **Opportunity:** The "Site Agent" feature can become the *primary* interface for WP Admin, replacing standard menus with a conversational/task-based UI.
+- **Threat:** Over-engineering the "Memory" (Database) might slow down the site. We must use CPTs efficiently.

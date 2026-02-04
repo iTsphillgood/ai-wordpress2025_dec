@@ -38,3 +38,33 @@ The user mentioned this site.
 1.  **Docs**: Update `AGENTS.md` to explicitly define "Jules" as the Autonomous Coding Agent persona.
 2.  **Experiment**: Scaffold `src/experiments/content-structure` as a "Labs" feature.
 3.  **Code**: Register the new experiment.
+
+## 7. GitHub "Most Starred" Analysis
+To make this project "liked" and popular (like top GitHub repos , , ), we must adopt:
+- **Clear Identity:** A strong "Why" (The "Jules" Persona helps here).
+- **Agent Integration:** Modern repos often use bots/agents for triage. We are building one *into* the product.
+- **Engagement:** "Good First Issues" and clear .
+- **Documentation:** Interactive docs (Playground) and high-quality guides.
+
+## 8. Agent Memory in WordPress
+To implement the "Database and Reminders" requested:
+- **Option A: Custom Tables.** Fast, but complex setup.
+- **Option B: WP Options.** Good for simple settings, bad for "100 daily tasks".
+- **Option C: Custom Post Type ().**
+    - **Pros:** Built-in UI support, metadata, easy querying, scalable.
+    - **Decision:** We will use a CPT `ai_agent_task` (hidden) to store the Agent's "Daily Tasks" and "Reminders".
+
+## 7. GitHub "Most Starred" Analysis
+To make this project "liked" and popular (like top GitHub repos `freeCodeCamp`, `vscode`, `react`), we must adopt:
+- **Clear Identity:** A strong "Why" (The "Jules" Persona helps here).
+- **Agent Integration:** Modern repos often use bots/agents for triage. We are building one *into* the product.
+- **Engagement:** "Good First Issues" and clear `CONTRIBUTING.md`.
+- **Documentation:** Interactive docs (Playground) and high-quality guides.
+
+## 8. Agent Memory in WordPress
+To implement the "Database and Reminders" requested:
+- **Option A: Custom Tables.** Fast, but complex setup.
+- **Option B: WP Options.** Good for simple settings, bad for "100 daily tasks".
+- **Option C: Custom Post Type (`ai_agent_task`).**
+    - **Pros:** Built-in UI support, metadata, easy querying, scalable.
+    - **Decision:** We will use a CPT `ai_agent_task` (hidden) to store the Agent's "Daily Tasks" and "Reminders".
